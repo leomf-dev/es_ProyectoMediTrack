@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="25dp"
+    android:paddingBottom="16dp">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Control Medico"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvFechaRegsitroLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fecha Registro:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tvFechaRegistro"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvFechaRegistro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="20/10/2023"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintTop_toTopOf="@id/tvFechaRegsitroLabel"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvHoraLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hora Registro:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toStartOf="@id/tvHora"
+        app:layout_constraintTop_toBottomOf="@id/tvFechaRegsitroLabel" />
+
+    <TextView
+        android:id="@+id/tvHora"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="15:00"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintTop_toTopOf="@id/tvHoraLabel"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <TextView
+        android:id="@+id/tvPacienteLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Paciente:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvHoraLabel"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvPaciente"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Diana Vera Ventura"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvPacienteLabel"
+        app:layout_constraintTop_toTopOf="@id/tvPacienteLabel" />
+
+    <TextView
+        android:id="@+id/tvEdadLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Edad:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPacienteLabel"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvEdad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="32"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvEdadLabel"
+        app:layout_constraintTop_toTopOf="@id/tvEdadLabel" />
+
+    <TextView
+        android:id="@+id/tvAlturaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Altura:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginStart="30dp"
+        app:layout_constraintStart_toEndOf="@id/tvEdad"
+        app:layout_constraintTop_toTopOf="@id/tvEdadLabel" />
+
+    <TextView
+        android:id="@+id/tvAltura"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1.50 m"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvAlturaLabel"
+        app:layout_constraintTop_toTopOf="@id/tvAlturaLabel" />
+
+    <TextView
+        android:id="@+id/tvPresionLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Presión Arterial:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvEdadLabel"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvPresion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="120/80 mm Hg"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvPresionLabel"
+        app:layout_constraintTop_toTopOf="@id/tvPresionLabel" />
+
+    <TextView
+        android:id="@+id/tvComentariosLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Comentarios:"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPresionLabel"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvComentarios"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Me sentí un poco cansado"
+        android:textColor="@color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvComentariosLabel"
+        app:layout_constraintTop_toTopOf="@id/tvComentariosLabel" />
+
+    <TextView
+        android:id="@+id/tvIMCLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Indice de Masa Corporal (IMC):"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        app:layout_constraintStart_toStartOf="@id/tvComentariosLabel"
+        app:layout_constraintTop_toBottomOf="@id/tvComentariosLabel"/>
+
+    <TextView
+        android:id="@+id/tvIMC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bajo peso"
+        android:textColor="@color/black"
+        android:layout_marginTop="8dp"
+        app:layout_constraintStart_toEndOf="@id/tvIMCLabel"
+        app:layout_constraintBottom_toBottomOf="@id/tvIMCLabel"
+        android:layout_marginStart="4dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEliminar"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="32dp"
+        android:text="Eliminar Registro"
+        android:textColor="@color/white"
+        android:backgroundTint="#FF4C1F"
+        app:cornerRadius="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvIMCLabel" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

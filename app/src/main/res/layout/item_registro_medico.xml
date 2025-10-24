@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="16dp">
+
+    <TextView
+        android:id="@+id/tvFechaRegsitroLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fecha Registro:"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tvFechaRegistro"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvFechaRegistro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="20/10/2023"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintTop_toTopOf="@id/tvFechaRegsitroLabel"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvHoraLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hora Registro:"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tvHora"
+        app:layout_constraintTop_toBottomOf="@id/tvFechaRegsitroLabel" />
+
+    <TextView
+        android:id="@+id/tvHora"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="15:00"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintTop_toTopOf="@id/tvHoraLabel"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <TextView
+        android:id="@+id/tvPacienteLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Paciente:"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvPaciente"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Diana Vera Ventura"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvPacienteLabel"
+        app:layout_constraintTop_toTopOf="@id/tvPacienteLabel" />
+
+    <TextView
+        android:id="@+id/tvEdadLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Edad:"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPacienteLabel"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvEdad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="32"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvEdadLabel"
+        app:layout_constraintTop_toTopOf="@id/tvEdadLabel" />
+
+    <TextView
+        android:id="@+id/tvAlturaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Altura:"
+        android:textStyle="bold"
+        android:layout_marginStart="16dp"
+        app:layout_constraintStart_toEndOf="@id/tvEdad"
+        app:layout_constraintTop_toTopOf="@id/tvEdadLabel" />
+
+    <TextView
+        android:id="@+id/tvAltura"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1.50 m"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvAlturaLabel"
+        app:layout_constraintTop_toTopOf="@id/tvAlturaLabel" />
+
+    <TextView
+        android:id="@+id/tvPresionLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Presión Arterial:"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvEdadLabel"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvPresion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="120/80 mm Hg"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvPresionLabel"
+        app:layout_constraintTop_toTopOf="@id/tvPresionLabel" />
+
+    <TextView
+        android:id="@+id/tvComentariosLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Comentarios:"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPresionLabel"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvComentarios"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Me sentí un poco cansado"
+        android:textColor="@color/black"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toEndOf="@id/tvComentariosLabel"
+        app:layout_constraintTop_toTopOf="@id/tvComentariosLabel" />
+
+    <View
+        android:id="@+id/vSeparador"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/black"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvComentariosLabel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
